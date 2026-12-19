@@ -7,18 +7,6 @@ export const Card = styled.div`
   margin-bottom: 32px;
   width: 320px;
   height: 338px;
-
-  //codigo para usar no proximo styles
-  // position: relative;
-  // &::after {
-  //   position: absolute;
-  //   top: 0;
-  //   left: 0;
-  //   width: 100%;
-  //   height: 100%;
-  //   background-color: rgba(200, 200, 200, 0.4);
-  //   content: '';
-  // }
 `
 export const CardDescricao = styled.p`
   width: 304px;
@@ -54,13 +42,47 @@ export const Button = styled.button`
   font-weight: 700;
   font-style: Bold;
   font-size: 14px;
-
   color: ${cores.rosaEscuro};
   background-color: ${cores.Branco};
   border: none;
+`
+export const Modal = styled.div`
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  display: none;
+  align-items: center;
 
-  // .Button:hover {
-  //   background-color:${cores.rosaClaro}
-  //   transform: translateY(-2px);
-  // }
+  &.visivel {
+    display: flex;
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+`
+export const ModalContent = styled.div`
+  max-width: 1024px;
+  position: relative;
+  z-index: 1;
+
+  header {
+    // display: flex;
+    justify-content: space between;
+    margin-bottom: 24px;
+  }
+
+  img {
+    display: block;
+    max-widht: 100%;
+    background-color: rgba(230, 103, 103, 1);
+  }
 `

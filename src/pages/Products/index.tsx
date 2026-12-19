@@ -1,10 +1,11 @@
 import { useParams } from 'react-router-dom'
 
-import Vector from '../../components/Vector'
 import Apresentacao from '../../components/Apresentacao'
 import ProductsList from '../../components/ProductsList/inde'
 
 import { useEffect, useState } from 'react'
+import Gallery from '../../components/Gallery'
+import Vector from '../../components/Vector'
 
 export type Efood2 = {
   id: number
@@ -28,9 +29,13 @@ const Products = () => {
 
   return (
     <>
-      <Vector />
-      <Apresentacao />
-      <ProductsList background={'rosaClaro'} efood2={action2} />
+      {
+        <>
+          <Vector />
+          <Apresentacao />
+          <ProductsList background={'rosaClaro'} efood2={action2} />
+        </>
+      }
     </>
   )
 }
