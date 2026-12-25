@@ -73,16 +73,4 @@ export const ModalContent = styled.div`
   max-width: 1024px;
   position: relative;
   z-index: 1;
-
-  header {
-    // display: flex;
-    justify-content: space between;
-    margin-bottom: 24px;
-  }
-
-  img {
-    display: block;
-    max-widht: 100%;
-    background-color: rgba(230, 103, 103, 1);
-  }
 `

@@ -14,7 +14,7 @@ const mock: ModalItem[] = [
   }
 ]
 
-const Hero = () => (
+const Gallery = () => (
   <Section className="container">
     {mock.map((media, index) => (
       <>
@@ -44,7 +44,7 @@ const Hero = () => (
   </Section>
 )
 
-export default Hero
+export default Gallery
 
 //  <Section>
 //       <img src={pizza} alt="pizza" />
